@@ -1,0 +1,46 @@
+/*
+ * HarmonyOS Sans SC（中文）。字体文件需从华为官方渠道获取后放入本目录，见 README.md。
+ * 本样式表只在 HarmonyOS_Sans_SC_Regular.woff2 存在时由 Vite 插件注入（config/vite-plugins.ts）。
+ * unicode-range 只覆盖 CJK 字符与全角标点：西文与数字始终由 IBM Plex Sans 渲染。
+ * local() 优先使用系统已安装的同名字体（HarmonyOS 设备、已安装字体的桌面）。
+ */
+
+@font-face {
+  font-family: 'HarmonyOS Sans SC';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    local('HarmonyOS Sans SC'),
+    local('HarmonyOS Sans SC Regular'),
+    local('HarmonyOS_Sans_SC_Regular'),
+    url('/fonts/HarmonyOS_Sans_SC_Regular.woff2') format('woff2');
+  unicode-range: U+2E80-2FDF, U+3000-303F, U+3100-312F, U+31C0-31EF, U+3200-33FF, U+3400-4DBF, U+4E00-9FFF,
+    U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF, U+20000-2A6DF;
+}
+
+@font-face {
+  font-family: 'HarmonyOS Sans SC';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src:
+    local('HarmonyOS Sans SC Medium'),
+    local('HarmonyOS_Sans_SC_Medium'),
+    url('/fonts/HarmonyOS_Sans_SC_Medium.woff2') format('woff2');
+  unicode-range: U+2E80-2FDF, U+3000-303F, U+3100-312F, U+31C0-31EF, U+3200-33FF, U+3400-4DBF, U+4E00-9FFF,
+    U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF, U+20000-2A6DF;
+}
+
+@font-face {
+  font-family: 'HarmonyOS Sans SC';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src:
+    local('HarmonyOS Sans SC Bold'),
+    local('HarmonyOS_Sans_SC_Bold'),
+    url('/fonts/HarmonyOS_Sans_SC_Bold.woff2') format('woff2');
+  unicode-range: U+2E80-2FDF, U+3000-303F, U+3100-312F, U+31C0-31EF, U+3200-33FF, U+3400-4DBF, U+4E00-9FFF,
+    U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF, U+20000-2A6DF;
+}
