@@ -1,0 +1,1 @@
+import{A as e}from"./queries-BRQgqdhF.js";function t(t){let n=e(t??null).data;return n!==void 0&&n.id===t&&n.archived===!0}export{t};
