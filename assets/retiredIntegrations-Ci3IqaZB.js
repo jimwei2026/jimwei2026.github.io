@@ -1,0 +1,1 @@
+var e=new Set([`batches.run`]),t=new Set([`batch.finished`,`template.published`]);function n(t){return e.has(t)}function r(e){return t.has(e)}export{r as n,n as t};

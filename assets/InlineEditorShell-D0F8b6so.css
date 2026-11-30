@@ -1,0 +1,1 @@
+:root[data-fc-inline-editing] [data-testid=canvas-page]>:not(main){opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--duration-base) ease-out, visibility 0s linear var(--duration-base)}@media (prefers-reduced-motion:reduce){:root[data-fc-inline-editing] [data-testid=canvas-page]>:not(main){transition:none}}
