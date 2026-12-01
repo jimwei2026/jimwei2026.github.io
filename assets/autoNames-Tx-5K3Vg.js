@@ -1,0 +1,1 @@
+var e=[/^未命名项目(\s|$)/,/^Untitled project(\s|$)/i],t=[/^未命名画布(\s|$)/,/^Untitled canvas(\s|$)/i];function n(t){return e.some(e=>e.test(t.trim()))}function r(e){return t.some(t=>t.test(e.trim()))}export{n,r as t};
